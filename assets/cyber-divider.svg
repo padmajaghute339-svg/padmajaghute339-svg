@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 24" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="70%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulseLine { stroke-dasharray: 260 940; animation: glide 3.6s linear infinite; }
+    @keyframes glide { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+  </style>
+  <line x1="40" y1="12" x2="1160" y2="12" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/>
+  <line class="pulseLine" x1="40" y1="12" x2="1160" y2="12" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+</svg>

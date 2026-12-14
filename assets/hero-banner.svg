@@ -1,0 +1,98 @@
+<svg viewBox="0 0 1200 340" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#17113a"/>
+      <stop offset="100%" stop-color="#06283d"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="neonGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .grid { stroke: rgba(0, 229, 255, 0.08); stroke-width: 1; }
+    .net-line { stroke: rgba(0, 229, 255, 0.28); stroke-width: 1.5; stroke-dasharray: 6 6; animation: dash 7s linear infinite; }
+    .title {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 58px; font-weight: 800; letter-spacing: 6px;
+      fill: url(#titleGrad); filter: url(#neonGlow);
+      animation: rise 1s ease-out forwards;
+    }
+    .sub {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 18px; fill: #e2e8f0; letter-spacing: 2.5px;
+      animation: rise 1.3s ease-out forwards;
+    }
+    .pill { font-family: 'JetBrains Mono', monospace; font-size: 13px; fill: #00e5ff; font-weight: 700; }
+    .sweep { animation: sweepMove 4.2s linear infinite; }
+    .w1 { animation: waveDrift 6s ease-in-out infinite alternate; }
+    .w2 { animation: waveDrift 8s ease-in-out infinite alternate-reverse; }
+    .floatA { animation: floatY 4.5s ease-in-out infinite; }
+    .floatB { animation: floatY 6s ease-in-out infinite reverse; }
+    .ring { animation: pulseRing 2.2s ease-out infinite; transform-origin: 422px 233px; }
+
+    @keyframes dash { to { stroke-dashoffset: -48; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes sweepMove { 0% { transform: translateX(-250px); } 100% { transform: translateX(1400px); } }
+    @keyframes waveDrift { from { transform: translateX(0); } to { transform: translateX(-70px); } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0); opacity: 0.65; } 50% { transform: translateY(-14px); opacity: 1; } }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.4); opacity: 0; } }
+  </style>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+
+  <g class="grid">
+    <line x1="0" y1="85" x2="1200" y2="85"/>
+    <line x1="0" y1="170" x2="1200" y2="170"/>
+    <line x1="0" y1="255" x2="1200" y2="255"/>
+    <line x1="200" y1="0" x2="200" y2="340"/>
+    <line x1="400" y1="0" x2="400" y2="340"/>
+    <line x1="600" y1="0" x2="600" y2="340"/>
+    <line x1="800" y1="0" x2="800" y2="340"/>
+    <line x1="1000" y1="0" x2="1000" y2="340"/>
+  </g>
+
+  <g>
+    <line class="net-line" x1="110" y1="80" x2="210" y2="160"/>
+    <line class="net-line" x1="210" y1="160" x2="135" y2="235"/>
+    <line class="net-line" x1="1090" y1="85" x2="990" y2="165"/>
+    <line class="net-line" x1="990" y1="165" x2="1070" y2="240"/>
+    <circle class="floatA" cx="110" cy="80" r="6" fill="#00e5ff" filter="url(#neonGlow)"/>
+    <circle class="floatB" cx="210" cy="160" r="5" fill="#c084fc"/>
+    <circle class="floatA" cx="135" cy="235" r="4" fill="#00e5ff"/>
+    <circle class="floatB" cx="1090" cy="85" r="7" fill="#c084fc" filter="url(#neonGlow)"/>
+    <circle class="floatA" cx="990" cy="165" r="5" fill="#00e5ff"/>
+    <circle class="floatB" cx="1070" cy="240" r="4" fill="#c084fc"/>
+  </g>
+
+  <rect class="sweep" x="0" y="0" width="180" height="340" fill="rgba(0,229,255,0.045)" transform="skewX(-18)"/>
+
+  <path class="w1" d="M0,275 C260,220 460,320 720,265 C960,215 1120,305 1350,255 L1350,340 L0,340 Z" fill="url(#wave1)"/>
+  <path class="w2" d="M0,290 C220,325 480,235 760,285 C1000,325 1140,245 1350,280 L1350,340 L0,340 Z" fill="url(#wave2)"/>
+
+  <text x="600" y="135" text-anchor="middle" class="title">PADMAJA GHUTE</text>
+  <text x="600" y="178" text-anchor="middle" class="sub">COMPUTER SCIENCE  •  DATA SCIENCE  •  AI &amp; FULL-STACK</text>
+
+  <rect x="395" y="213" width="410" height="40" rx="20" fill="rgba(0, 229, 255, 0.08)" stroke="#00e5ff" stroke-opacity="0.5"/>
+  <circle class="ring" cx="422" cy="233" r="5" fill="#10b981"/>
+  <circle cx="422" cy="233" r="4.5" fill="#10b981"/>
+  <text x="612" y="238" text-anchor="middle" class="pill">BUILDING INTELLIGENT DATA &amp; AI SYSTEMS</text>
+</svg>

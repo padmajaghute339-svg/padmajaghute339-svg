@@ -1,0 +1,51 @@
+<svg viewBox="0 0 900 180" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="100%" stop-color="#1a103d"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .spin1 { animation: spin 9s linear infinite; transform-origin: 110px 90px; }
+    .spin2 { animation: spin 6s linear infinite reverse; transform-origin: 110px 90px; }
+    .label { font-family: 'JetBrains Mono', monospace; font-size: 16px; fill: #f8fafc; font-weight: 700; }
+    .sub { font-family: 'JetBrains Mono', monospace; font-size: 13px; fill: #94a3b8; }
+    .bar1 { animation: grow1 3s ease-in-out infinite alternate; }
+    .bar2 { animation: grow2 3.5s ease-in-out infinite alternate; }
+    .bar3 { animation: grow3 2.8s ease-in-out infinite alternate; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes grow1 { from { width: 220px; } to { width: 390px; } }
+    @keyframes grow2 { from { width: 180px; } to { width: 350px; } }
+    @keyframes grow3 { from { width: 260px; } to { width: 410px; } }
+  </style>
+
+  <rect width="900" height="180" rx="14" fill="url(#cardBg)" stroke="#00e5ff" stroke-opacity="0.35"/>
+
+  <circle cx="110" cy="90" r="52" fill="none" stroke="#00e5ff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="110" cy="90" r="34" fill="none" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g class="spin1">
+    <circle cx="110" cy="38" r="5" fill="#00e5ff"/>
+  </g>
+  <g class="spin2">
+    <circle cx="144" cy="90" r="4.5" fill="#c084fc"/>
+  </g>
+  <circle cx="110" cy="90" r="10" fill="#00e5ff" fill-opacity="0.85"/>
+
+  <text x="200" y="45" class="label">ACTIVE ENGINEERING &amp; RESEARCH PIPELINE</text>
+
+  <text x="200" y="78" class="sub">ML &amp; Deep Learning</text>
+  <rect x="390" y="66" width="430" height="10" rx="5" fill="#1e293b"/>
+  <rect class="bar1" x="390" y="66" width="360" height="10" rx="5" fill="url(#barGrad)"/>
+
+  <text x="200" y="113" class="sub">Data Analytics &amp; BI</text>
+  <rect x="390" y="101" width="430" height="10" rx="5" fill="#1e293b"/>
+  <rect class="bar2" x="390" y="101" width="330" height="10" rx="5" fill="url(#barGrad)"/>
+
+  <text x="200" y="148" class="sub">Full-Stack AI Apps</text>
+  <rect x="390" y="136" width="430" height="10" rx="5" fill="#1e293b"/>
+  <rect class="bar3" x="390" y="136" width="380" height="10" rx="5" fill="url(#barGrad)"/>
+</svg>
