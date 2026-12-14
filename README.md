@@ -1,116 +1,238 @@
 
-<!-- ANIMATED HEADER -->
+<!-- ═══════════════ ANIMATED HERO ═══════════════ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:302b63,100:00c6ff&height=220&section=header&text=Padmaja%20Ghute&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Data%20Science%20%7C%20AI%2FML&descAlignY=55&descSize=18"/>
-
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Intelligent+Solutions;Data+Science+%7C+AI+%2F+ML;Turning+Ideas+Into+Reality;Always+Learning+New+Technologies" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:08001f,50:25216b,100:00c6ff&text=PADMAJA%20GHUTE&fontSize=55&fontColor=ffffff&animation=fadeIn&stroke=00c6ff&strokeWidth=1&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=17&descAlignY=70"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=padmajaghute339-svg&label=PROFILE+VIEWS&color=00c6ff&style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Padmaja+Ghute+%F0%9F%91%8B;Software+Engineer+in+Progress+%F0%9F%92%BB;Data+Science+%7C+AI+%7C+Machine+Learning;Building+Smart+%26+Scalable+Solutions;Turning+Data+Into+Intelligence+%E2%9C%A8" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=padmajaghute339-svg&style=for-the-badge&color=blueviolet&label=PROFILE+VISITORS"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
-<h2 align="center">⚡ About Me</h2>
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+<h2 align="center">◈ ABOUT ME</h2>
 
-- 👩‍💻 Software Engineer & Data Science Enthusiast
-- 🎓 Computer Science Engineering (Data Science)
-- 🤖 Interested in AI, Machine Learning & Generative AI
-- 📊 Passionate about Data Analytics and Visualization
-- 💡 Building real-world software and ML projects
-- 🌱 Currently improving my problem-solving skills
-- 🎯 Goal: Build impactful technology solutions
+<table border="0">
+<tr>
+<td width="60%" valign="middle">
 
-<br clear="right"/>
+### Hey there! I'm Padmaja 👩‍💻
+
+I'm a Computer Science Engineering student specializing in Data Science, passionate about building intelligent applications and solving real-world problems through technology.
+
+- 🔭 Exploring AI, ML & Software Development
+- 🧠 Learning advanced Machine Learning concepts
+- 📊 Interested in Data Analytics & Visualization
+- 💻 Building practical, real-world projects
+- 🌱 Improving DSA and problem-solving skills
+- 🎯 Aspiring Software Engineer
+
+**My philosophy:** Learn continuously. Build creatively. Innovate fearlessly.
+
+</td>
+<td width="40%" align="center">
+
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- TECH STACK -->
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<!-- ═══════════════ TECH ARSENAL ═══════════════ -->
+
+<h2 align="center">◈ MY TECH ARSENAL</h2>
 
 <div align="center">
 
 ### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css"/>
 
-### Data Science & AI/ML
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark"/>
 
-### Tools & Technologies
-<img src="https://skillicons.dev/icons?i=react,fastapi,postgres,mysql,mongodb,docker,git,github,vscode"/>
+<br/><br/>
+
+### Data Science & Artificial Intelligence
+
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn&theme=dark"/>
+
+<br/><br/>
+
+### Frameworks & Development
+
+<img src="https://skillicons.dev/icons?i=react,fastapi,streamlit&theme=dark"/>
+
+<br/><br/>
+
+### Databases & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,vscode&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
 </div>
 
 ---
 
-<!-- GITHUB STATS -->
-<h2 align="center">📊 GitHub Analytics</h2>
+<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
+
+<h2 align="center">◈ FEATURED PROJECTS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=padmajaghute339-svg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF"/>
+<table>
+<tr>
+<td width="50%">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=padmajaghute339-svg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF"/>
+### 🌍 AQI Prediction
 
-<br/>
+Machine Learning model to predict Air Quality Index using environmental and pollution parameters.
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=padmajaghute339-svg&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF"/>
+**Tech:** Python, Pandas, Scikit-learn, ML
+
+</td>
+<td width="50%">
+
+### 🧠 Twitter Sentiment Analysis
+
+NLP-based system to classify social media text into positive, negative and neutral sentiments.
+
+**Tech:** Python, NLP, NLTK, TF-IDF
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🍽️ Indian Food Recommender
+
+Data-driven food recommendation project exploring food preferences and recommendation logic.
+
+**Tech:** Python, Pandas, Machine Learning
+
+</td>
+<td width="50%">
+
+### 🚗 Road Accident Severity Analysis
+
+Analyze accident-related data to identify patterns and understand factors associated with accident severity.
+
+**Tech:** Python, Pandas, Visualization
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📺 Netflix Data Analysis
+
+Clean and analyze Netflix datasets to discover content trends and insights.
+
+**Tech:** Python, NumPy, Pandas, Matplotlib
+
+</td>
+<td width="50%">
+
+### 📊 E-Commerce Analysis
+
+Explore sales, customer behavior and business performance through data analytics.
+
+**Tech:** Python, SQL, Power BI
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-<!-- ACTIVITY GRAPH -->
-<h2 align="center">📈 Contribution Activity</h2>
+<!-- ═══════════════ CURRENT FOCUS ═══════════════ -->
+
+<h2 align="center">◈ CURRENTLY EXPLORING</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=padmajaghute339-svg&bg_color=0d1117&color=00c6ff&line=8a2be2&point=ffffff&area=true&hide_border=true"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=BD93F9&center=true&vCenter=true&width=650&lines=Deep+Learning+%26+Neural+Networks;Generative+AI+%26+LLMs;Advanced+Data+Analytics;Backend+Development+with+FastAPI;Building+Production+Ready+Applications"/>
+
+<br/><br/>
+
+| Focus Area | My Goal |
+|:---|:---|
+| 🤖 Machine Learning | Build predictive models |
+| 🧠 Generative AI | Explore intelligent applications |
+| 📊 Data Analytics | Extract meaningful insights |
+| ☁️ Cloud & Deployment | Deploy real-world projects |
 
 </div>
 
 ---
 
-<!-- SNAKE ANIMATION -->
-<h2 align="center">🐍 Contribution Snake</h2>
+<!-- ═══════════════ CODING MINDSET ═══════════════ -->
+
+<h2 align="center">◈ BEYOND THE CODE</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/padmajaghute339-svg/padmajaghute339-svg/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://img.shields.io/badge/Problem_Solving-Active-00c6ff?style=flat-square"/>
+<img src="https://img.shields.io/badge/Creative_Thinking-Always-purple?style=flat-square"/>
+<img src="https://img.shields.io/badge/Learning-Every_Day-blue?style=flat-square"/>
+
+<br/><br/>
+
+💡 Building ideas into applications
+
+🔍 Exploring new technologies
+
+🚀 Creating solutions that matter
+
+📚 Learning something new every day
 
 </div>
 
 ---
 
-<!-- CONNECT -->
-<h2 align="center">🌐 Connect With Me</h2>
+<!-- ═══════════════ CONNECT ═══════════════ -->
+
+<h2 align="center">◈ LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="https://github.com/padmajaghute339-svg">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/padmaja-ghute-a92011368/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+### 💜 Thanks for visiting my profile!
+
+**"Dream. Design. Develop. Deploy."**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:08001f&height=130&section=footer"/>
 
 </div>
 
----
 
-<div align="center">
 
-### ✨ "Code. Create. Innovate. Repeat."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:020024&height=120&section=footer"/>
-
-</div>
 
