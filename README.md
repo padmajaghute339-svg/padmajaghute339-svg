@@ -146,6 +146,20 @@ flowchart LR
 
 <img width="100%" src="./assets/cyber-divider.svg" alt="Animated Divider"/>
 
+<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
+
+<h2 align="center">◈ FEATURED PROJECTS</h2>
+
+<div align="center">
+
+| Project | Overview &amp; Impact | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🍛 **Indian Food Recommender System** | Hybrid TF-IDF + cosine similarity engine recommending dishes across 196 authentic Indian recipes, 26 states, 6 regions, and dietary/allergen filters with K-Means culinary clustering and Streamlit + web UI. | `Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit` `Plotly` | [Live Website](https://padmajaghute339-svg.github.io/indian-food-recommender-system/) • [GitHub Repo](https://github.com/padmajaghute339-svg/indian-food-recommender-system) |
+
+</div>
+
+<img width="100%" src="./assets/cyber-divider.svg" alt="Animated Divider"/>
+
 <!-- ═══════════════ COLLABORATION & CONNECT ═══════════════ -->
 
 <h2 align="center">◈ COLLABORATION &amp; CONNECT</h2>
